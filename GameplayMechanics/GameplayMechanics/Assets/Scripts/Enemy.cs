@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class Enemy : MonoBehaviour
 {
-    public float Speed = 150f;
+    public float Speed = 3f;
     private Rigidbody enemyRb;
     private GameObject player;
 
